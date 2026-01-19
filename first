@@ -1,0 +1,12 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Tool</title>
+</head>
+<body>
+  <h1>My Free One Page Tool</h1>
+  <input type="number" placeholder="Enter value">
+  <button>Calculate</button>
+</body>
+</html>
